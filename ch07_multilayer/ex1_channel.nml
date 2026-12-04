@@ -1,0 +1,15 @@
+&run
+ meshfile='mesh_ex1_channel.txt', out='ex1_channel',
+ nlayer = 1,
+ h = 4.0,
+ e = 0.9,
+ dt = 2.5,
+ tend = 8000.0,
+ nout = 1,
+ amp = 0.1,
+ period = 200.0,
+ tide_type = 0,
+ ngauge = 2,
+ gx = 200, 0,
+ gy = 50, 50,
+/

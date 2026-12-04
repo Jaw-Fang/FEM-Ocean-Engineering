@@ -1,0 +1,37 @@
+# compiled files
+*.o
+*.mod
+*.exe
+*.out
+a.out
+fem1d
+fem2d
+fem2dq
+rectmesh
+quadmesh
+beam
+heat1d
+wave1d
+mlfem
+nhflume
+harbor_fem
+harbor_bem
+step[0-9]_*
+!step[0-9]_*.f90
+
+# program output
+*_R.txt
+!ch09_harbor_resonance/steps/e1bem_R.txt
+*_field.txt
+*_gauges.txt
+*_final.txt
+
+# Python / figures
+__pycache__/
+*.pyc
+*.png
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db

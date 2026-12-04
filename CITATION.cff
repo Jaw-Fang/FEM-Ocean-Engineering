@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these programs, please cite the book."
+title: "FEM-Ocean-Engineering: programs for The Finite Element Method: Principles, Program Development, and Ocean Engineering Applications"
+authors:
+  - family-names: "Lee"
+    given-names: "Jaw-Fang"
+repository-code: "https://github.com/Jaw-Fang/FEM-Ocean-Engineering"
+license: MIT
+type: software

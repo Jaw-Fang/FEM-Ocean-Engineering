@@ -1,0 +1,15 @@
+&run
+ meshfile='mesh_ex2_seiche.txt', out='ex2_seiche',
+ nlayer = 7,
+ h = 7.0,
+ chezy = 70.0,
+ e = 0.9,
+ dt = 13.0,
+ tend = 2470.0,
+ nout = 1,
+ eta0 = 0.6,
+ lx0 = 3400.0,
+ ngauge = 2,
+ gx = 927.27, 0,
+ gy = 0, 0,
+/

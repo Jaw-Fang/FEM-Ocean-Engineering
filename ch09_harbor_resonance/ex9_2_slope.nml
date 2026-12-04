@@ -1,0 +1,2 @@
+&fem mshfile='ex9_2.msh', h0=10., R0=400., theta=90., tmin=60., tmax=1200., nf=1141,
+     ngauge=1, xg(1)=0., yg(1)=-1000., out='ex9_2_slope' /

@@ -1,0 +1,16 @@
+&run
+ meshfile='mesh_ex3_wind.txt', out='ex3_wind',
+ nlayer = 10,
+ h = 10.0,
+ lam = 0.25,
+ chezy = 50.0,
+ e = 0.9,
+ dt = 5.0,
+ tend = 60000.0,
+ nout = 200,
+ taus = 0.1,
+ tramp = 3000.0,
+ ngauge = 1,
+ gx = 2500,
+ gy = 0,
+/

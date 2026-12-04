@@ -1,0 +1,2 @@
+&fem mshfile='ex9_1.msh', h0=0.2573, R0=0.2, theta=90., tmin=0., klmin=0.2, klmax=5.0, nf=481, lref=0.3212,
+     ngauge=1, xg(1)=0., yg(1)=-0.3212, ifield=0, out='ex9_1_fem' /

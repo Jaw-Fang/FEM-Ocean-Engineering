@@ -1,0 +1,15 @@
+&run
+ meshfile='mesh_ex4_harbour.txt', out='ex4_harbour',
+ nlayer = 1,
+ h = 36.6,
+ e = 0.9,
+ dt = 200.0,
+ tend = 156240.0,
+ nout = 1,
+ amp = 1.31,
+ period = 44640.0,
+ tide_type = 1,
+ ngauge = 2,
+ gx = 109000, 36333,
+ gy = 12333, 37000,
+/
